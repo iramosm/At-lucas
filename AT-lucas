@@ -1,0 +1,5 @@
+CREATE TABLE alunos (
+  ID bigint PRIMARY KEY,
+  CPF VARCHAR(100) NOT NULL
+);
+
